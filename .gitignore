@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+dist/
+.env
+*.env
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
