@@ -15,7 +15,7 @@ document.body.innerHTML = `
   <button id="btn-reset"></button>
 `;
 
-const { increment, decrement, reset, getCount } = require('../app');
+const { increment, decrement, reset, getCount } = require('../src/app');
 
 describe('Counter', () => {
   beforeEach(() => {

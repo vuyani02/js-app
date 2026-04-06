@@ -2,7 +2,7 @@
   "name": "js-counter-app",
   "version": "1.0.0",
   "description": "A simple JavaScript counter web application",
-  "main": "app.js",
+  "main": "src/app.js",
   "scripts": {
     "test": "jest --coverage",
     "test:watch": "jest --watch",
@@ -22,7 +22,7 @@
     "testEnvironment": "jsdom",
     "coverageDirectory": "coverage",
     "collectCoverageFrom": [
-      "app.js"
+      "src/app.js"
     ],
     "coverageThreshold": {
       "global": {
